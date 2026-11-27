@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="view-transition" content="same-origin">
+    <title>Portofolio - Ridola Parsito</title>
+    <link href="./output.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Start -->
+    <header class="sticky top-0 left-0 w-full flex items-center z-40 bg-white/50 backdrop-blur-md transition duration-300 shadow-sm">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div class="px-4">
+                    <a href="index.html" class="font-bold text-lg text-primary block py-4">Ridola Parsito</a>
+                </div>
+
+                <nav id="nav-menu" class="hidden lg:flex">
+                    <ul class="flex items-center">
+                        <li>
+                            <a href="index.html" class="text-base text-dark py-2 mx-6 flex hover:text-primary">Beranda</a>
+                        </li>
+                        <li>
+                            <a href="project.html" class="text-base py-2 mx-6 flex text-primary font-semibold">Project</a>
+                        </li>
+                        <li>
+                            <a href="sertifikat.html" class="text-base text-dark py-2 mx-6 flex hover:text-primary">Sertifikat</a>
+                        </li>
+                        <li>
+                            <a href="/pdf/CV_ridolaparsito.pdf" download="CV_Ridola_Parsito.pdf" class="text-base text-dark py-2 mx-6 flex hover:text-primary">CV</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Project Section Start -->
+    <section id="project" class="pt-10 pb-10 bg-slate-200 min-h-screen">
+        <div class="container mx-auto">
+            <div class="w-full px-4">
+                <div class="mx-auto text-center mb-14">
+                    <h2 class="font-bold text-dark text-3xl mb-4 sm:text-2xl">Project yang saya kerjakan selama ini</h2>
+                </div>
+            </div>
+            <div class="w-full px-4 flex flex-wrap justify-center xl:w-10/12 xl:mx-auto"></div>
+            
+            <!-- Project 1 -->
+            <div class="w-full px-4 flex flex-wrap justify-center xl:w-10/12 xl:mx-auto mb-10">
+                <div class="w-full md:w-2/4 bg-white p-5 rounded-lg shadow-md">
+                    <div class="rounded-md overflow-hidden cursor-pointer group" onclick="bukaModal(this)">
+                        <img src="img/project/1.png" alt="Project 1" class="w-full object-cover group-hover:scale-105 transition duration-300">
+                    </div>
+                    <h3 class="font-semibold text-xl text-center text-dark mt-5 mb-3">Puzzle Game</h3>
+                    <p class="font-medium text-secondary text-base text-center">
+                        Permainan Puzzle ini juga project pribadi buatan saya dan bisa menggunakan wajah sendiri dengan melakukan teknik ATM (Amati Tiru Modifikasi) dibuat dengan HTML, CSS, and JavaScript.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="w-full px-4 flex flex-wrap justify-center xl:w-10/12 xl:mx-auto mb-10">
+                <div class="w-full md:w-2/4 bg-white p-5 rounded-lg shadow-md">
+                    <div class="rounded-md overflow-hidden cursor-pointer group" onclick="bukaModal(this)">
+                        <img src="img/project/2.png" alt="Project 2" class="w-full mx-auto rounded-md object-cover group-hover:scale-105 transition duration-300"/>
+                    </div>
+                    <h3 class="font-semibold text-xl text-center text-dark mt-5 mb-3">Digital Marketing dan Sales</h3>
+                    <p class="font-medium text-secondary text-base text-center">Pembuatan menggunakan dengan HTML, CSS, and JavaScript.</p>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="w-full px-4 flex flex-wrap justify-center xl:w-10/12 xl:mx-auto">
+                <div class="w-full md:w-2/4 bg-white p-5 rounded-lg shadow-md">
+                    <div class="rounded-md overflow-hidden cursor-pointer group" onclick="bukaModal(this)">
+                        <img src="img/project/3.jpeg" alt="Project 3" class="w-3/5 mx-auto rounded-md object-cover group-hover:scale-105 transition duration-300"/>
+                    </div>
+                    <h3 class="font-semibold text-center text-xl text-dark mt-5 mb-3">Coffe Shop</h3>
+                    <p class="font-medium text-secondary text-base text-center">Website coffeshop saya buat sendiri untuk project pribadi dan saya menjalakannya menggunakan Expo Go serta pembuatan menggunakan Laravel 13 and React Native.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- Project Section End -->
+
+   
+    <!-- start menu radial toggle -->
+             <div id="wadah-radial" class="fixed bottom-14 right-14 sm:bottom-20 sm:right-20 z-50 w-8 h-8 sm:w-14 sm:h-14">
+            <div id="daftar-menu" class="relative w-full h-full pointer-events-none">
+                <a href="index.html" data-index="0"
+                    class="item-radial opacity-0 scale-90 pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-3 py-1.5 rounded-full bg-white text-slate-800 shadow border text-xs font-medium whitespace-nowrap transition-all duration-300 ease-out hover:bg-primary hover:text-white">
+                    Beranda
+                </a>
+
+                <a href="project.html" data-index="1"
+                class="item-radial opacity-0 scale-90 pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-3 py-1.5 rounded-full bg-white text-slate-800 shadow border text-xs font-medium whitespace-nowrap transition-all duration-300 ease-out hover:bg-primary hover:text-white">
+                    Project
+                </a>
+
+                <a href="sertifikat.html" data-index="2"
+                class="item-radial opacity-0 scale-90 pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-3 py-1.5 rounded-full bg-white text-slate-800 shadow border text-xs font-medium whitespace-nowrap transition-all duration-300 ease-out hover:bg-primary hover:text-white">
+                    Sertifikat
+                </a>
+
+                <a href="/pdf/CV_ridolaparsito.pdf" download="CV_Ridola_Parsito.pdf" data-index="3"
+                class="item-radial opacity-0 scale-90 pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-3 py-1.5 rounded-full bg-white text-slate-800 shadow border text-xs font-medium whitespace-nowrap transition-all duration-300 ease-out hover:bg-primary hover:text-white">
+                    CV
+                </a>
+            </div>
+    <!-- end menu radial toggle -->
+
+            <!-- Tombol Utama -->
+            <button id="btn-menu" type="button" aria-expanded="false"
+                class="relative z-10 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-primary text-white shadow-lg flex items-center justify-center text-xl sm:text-2xl font-bold leading-none active:scale-95 transition-transform duration-200">
+                <span id="icon-menu" class="inline-block transition-transform duration-300 ease-out">+</span>
+            </button>
+        </div>
+
+
+    <!-- Lightbox untuk memperbesar gambar project -->
+    <div id="projectModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50 p-4" onclick="tutupModal()">
+        <div class="bg-white rounded-xl max-w-3xl w-full overflow-hidden shadow-2xl relative p-4" onclick="event.stopPropagation()">
+            <button onclick="tutupModal()" class="absolute top-3 right-3 bg-slate-800 hover:bg-black text-white rounded-full w-9 h-9 flex items-center justify-center font-bold">&times;</button>
+            <img id="modalImg" src="" alt="Preview Project" class="w-full max-h-[60vh] object-contain bg-slate-100 rounded-md mb-4">
+            <h3 id="modalTitle" class="font-bold text-xl text-dark mb-1 text-center"></h3>
+            <p id="modalDesc" class="text-secondary text-sm md:text-base text-center"></p>
+        </div>
+    </div>
+
+    <script>
+        function bukaModal(container) {
+            const imgSrc = container.querySelector('img').src;
+            const card = container.closest('div.bg-white');
+            const title = card.querySelector('h3').innerText;
+            const desc = card.querySelector('p').innerText;
+
+            document.getElementById('modalImg').src = imgSrc;
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalDesc').innerText = desc;
+
+            const modal = document.getElementById('projectModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function tutupModal() {
+            const modal = document.getElementById('projectModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+
+    </script>
+    <script src="src/js/script.js"></script>
+</body>
+</html>
